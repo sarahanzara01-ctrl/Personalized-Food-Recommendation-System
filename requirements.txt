@@ -1,0 +1,12 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.1
+joblib>=1.2
+streamlit>=1.30
+matplotlib>=3.7
+seaborn>=0.13
+
+# Optional — included automatically if importable, skipped gracefully otherwise.
+# On macOS these additionally require the OpenMP runtime: `brew install libomp`
+xgboost>=1.7
+lightgbm>=3.3
